@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vincent van Gogh — Astrophile Gallery</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#f6c84c;--muted:#9aa4b2;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#071021 0%, #071726 60%);color:#e6eef8;line-height:1.5}
+    header{padding:48px 24px;text-align:center}
+    .container{max-width:980px;margin:0 auto;padding:0 20px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center}
+    .title{font-size:clamp(22px,4vw,36px);margin:0 0 8px}
+    .subtitle{color:var(--muted);margin:0 0 16px}
+    .portrait{background:var(--glass);padding:18px;border-radius:12px;text-align:center}
+    .portrait img{width:100%;height:auto;border-radius:8px;display:block}
+    nav{display:flex;gap:12px;justify-content:center;margin-top:18px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;background:transparent}
+    nav a:hover{color:#fff;background:rgba(255,255,255,0.03)}
+    section.bio{margin:36px 0;padding:20px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px}
+    h2{margin:0 0 12px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:18px 0}
+    article.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .art-img{width:100%;height:180px;object-fit:cover;border-radius:8px;background:linear-gradient(90deg,#0b1a2b,#122535)}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+    .meta .code{font-family:monospace;background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:6px;color:var(--accent)}
+    .readmore{display:inline-block;margin-top:10px;color:var(--accent);text-decoration:none}
+    footer{padding:24px;text-align:center;color:var(--muted);font-size:14px;margin-top:36px}
+    @media (max-width:880px){.hero{grid-template-columns:1fr} .portrait{order:-1}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div>
+        <h1 class="title">Vincent van Gogh</h1>
+        <p class="subtitle">Sebuah halaman singkat yang memperkenalkan sang maestro Post-Impresionisme dan 6 karya pilihannya.</p>
+        <nav>
+          <a href="#starry-night">Starry Night</a>
+          <a href="#sunflowers">Vase with Fourteen Sunflowers</a>
+          <a href="#self-portrait">Self-Portrait</a>
+          <a href="#potato-eaters">The Potato Eaters</a>
+          <a href="#wheatfield">Wheatfield with Crows</a>
+          <a href="#bedroom">The Bedroom</a>
+        </nav>
+      </div>
+      <aside class="portrait">
+        <!-- Ganti src dengan foto van gogh bila tersedia -->
+        <img src="images/van-gogh-portrait.jpg" alt="Portrait of Vincent van Gogh">
+        <p style="margin:10px 0 0;color:var(--muted);font-size:13px">Vincent van Gogh (1853–1890)</p>
+      </aside>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="bio">
+      <h2>Tentang Vincent van Gogh</h2>
+      <p>Vincent van Gogh adalah pelukis Belanda yang dikenal karena sapuan kuas ekspresif dan penggunaan warna yang intens. Meskipun hidupnya singkat dan ia menjual sangat sedikit karyanya semasa hidup, pengaruhnya terhadap seni modern sangat besar — terutama lewat karya-karya seperti <em>Starry Night</em>, serangkaian <em>Sunflowers</em>, dan potret-potret pribadinya.</p>
+    </section>
+
+    <section id="gallery">
+      <h2>6 Karya Pilihan</h2>
+      <div class="gallery">
+
+        <!-- 1. The Starry Night -->
+        <article id="starry-night" class="card">
+          <h3>The Starry Night (1889)</h3>
+          <img class="art-img" src="images/starry_night.jpg" alt="The Starry Night by Vincent van Gogh">
+          <div class="meta">
+            <div class="year">1889 — Oil on canvas</div>
+            <div class="code">Kode foto: VVG-001</div>
+          </div>
+          <p style="margin-top:8px;color:var(--muted)">
+            <strong>Analisis rinci:</strong> Dilukis selama masa tinggal Van Gogh di asrama Saint-Rémy-de-Provence, karya ini menampilkan langit malam berputar dengan sapuan kuas bergelombang yang dramatis. Komposisi memadukan elemen nyata (cemara dan bangunan) dengan interpretasi emosional dari langit—warna biru ultramarin dan kuning cerah digunakan untuk menciptakan kontras tinggi dan getaran visual. Secara simbolis, lukisan ini sering dibaca sebagai representasi pergolakan batin Van Gogh sekaligus kekaguman terhadap kosmos.
+          </p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px"><em>Catatan teknis:</em> 73.7 × 92.1 cm. Koleksi Museum of Modern Art (MoMA), New York.</p>
+        </article>
+
+        <!-- 2. Vase with Fourteen Sunflowers -->
+        <article id="sunflowers" class="card">
+          <h3>Vase with Fourteen Sunflowers (1888–1889)</h3>
+          <img class="art-img" src="images/sunflowers_14.jpg" alt="Vase with Fourteen Sunflowers by Vincent van Gogh">
+          <div class="meta">
+            <div class="year">1888–1889 — Oil on canvas</div>
+            <div class="code">Kode foto: VVG-002</div>
+          </div>
+          <p style="margin-top:8px;color:var(--muted)">
+            <strong>Analisis rinci:</strong> Van Gogh melukis beberapa versi bunga matahari di vas selama periode di Arles. Serangkaian karya ini mengeksplorasi variasi satu warna—beragam nada kuning—untuk mempelajari intensitas dan tekstur. "Vase with Fourteen Sunflowers" (variasi jumlah bunga berbeda dalam beberapa versi: 5, 7, 12–15 tergantung kanvas) menonjolkan sapuan cat tebal (impasto) yang memberi volume pada kelopak dan kepala bunga. Secara komposisi, latar yang relatif sederhana menonjolkan vibransi bunga sebagai simbol kehidupan, harapan, dan kehangatan.
+          </p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px"><em>Catatan teknis:</em> Berbagai versi tersebar di beberapa koleksi (mis. Van Gogh Museum, National Gallery). Gunakan kode foto untuk menautkan file gambar lokal Anda.</p>
+        </article>
+
+        <!-- 3. Self-Portrait -->
+        <article id="self-portrait" class="card">
+          <h3>Self-Portrait (pilihan salah satu dari beberapa, 1887–1889)</h3>
+          <img class="art-img" src="images/self_portrait.jpg" alt="Self-Portrait by Vincent van Gogh">
+          <div class="meta">
+            <div class="year">1887–1889 — Oil on canvas</div>
+            <div class="code">Kode foto: VVG-003</div>
+          </div>
+          <p style="margin-top:8px;color:var(--muted)">
+            <strong>Analisis rinci:</strong> Van Gogh membuat banyak potret diri sepanjang kariernya—diproduksi ketika ia sering tidak bisa membayar model. Self-portrait ini menunjukkan intensitas tatapan dan teknik sapuan yang tegas. Warna kulit cenderung hangat, dengan warna latar yang kontras untuk menonjolkan wajah dan ekspresi. Potret-potret Van Gogh sering dibaca sebagai eksperimen teknik dan refleksi kondisi psikologisnya.
+          </p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px"><em>Catatan teknis:</em> Pilih salah satu self-portrait yang ingin ditampilkan dan ganti src dengan file gambar yang sesuai.</p>
+        </article>
+
+        <!-- 4. The Potato Eaters -->
+        <article id="potato-eaters" class="card">
+          <h3>The Potato Eaters (1885)</h3>
+          <img class="art-img" src="images/potato_eaters.jpg" alt="The Potato Eaters by Vincent van Gogh">
+          <div class="meta">
+            <div class="year">1885 — Oil on canvas</div>
+            <div class="code">Kode foto: VVG-004</div>
+          </div>
+          <p style="margin-top:8px;color:var(--muted)">
+            <strong>Analisis rinci:</strong> Dilukis di Nuenen, karya ini menggambarkan keluarga petani yang berkumpul untuk makan — suasana gelap, palet bumi, dan figur kasar dimaksudkan untuk menyampaikan kerja keras dan kejujuran hidup pedesaan. Van Gogh ingin menampilkan kebenaran kehidupan petani: tangan kasar, wajah berkerut, dan pencahayaan sederhana yang menyorot ritual makan sebagai bukti kerja keras mereka.
+          </p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px"><em>Catatan teknis:</em> 82 × 114 cm. Koleksi Van Gogh Museum, Amsterdam (asli).</p>
+        </article>
+
+        <!-- 5. Wheatfield with Crows -->
+        <article id="wheatfield" class="card">
+          <h3>Wheatfield with Crows (1890)</h3>
+          <img class="art-img" src="images/wheatfield_with_crows.jpg" alt="Wheatfield with Crows by Vincent van Gogh">
+          <div class="meta">
+            <div class="year">July 1890 — Oil on canvas</div>
+            <div class="code">Kode foto: VVG-005</div>
+          </div>
+          <p style="margin-top:8px;color:var(--muted)">
+            <strong>Analisis rinci:</strong> Sering diasosiasikan dengan fase akhir hidup Van Gogh, lukisan ini menampilkan hamparan gandum yang luas dengan jalan berujung buntu dan gagak—elemen yang memperkuat nuansa kegelisahan dan kesepian. Sapuan kuasnya tajam dan arah tonal mengarah ke langit yang gelap, menciptakan ketegangan dramatis pada visual.
+          </p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px"><em>Catatan teknis:</em> 50.2 × 103 cm. Koleksi Van Gogh Museum, Amsterdam.</p>
+        </article>
+
+        <!-- 6. The Bedroom -->
+        <article id="bedroom" class="card">
+          <h3>The Bedroom (1888)</h3>
+          <img class="art-img" src="images/bedroom.jpg" alt="The Bedroom by Vincent van Gogh">
+          <div class="meta">
+            <div class="year">1888 — Oil on canvas</div>
+            <div class="code">Kode foto: VVG-006</div>
+          </div>
+          <p style="margin-top:8px;color:var(--muted)">
+            <strong>Analisis rinci:</strong> Dikenal juga sebagai "Bedroom in Arles", terdapat tiga versi lukisan ini. Komposisinya sederhana—meja, kursi, tempat tidur—namun perspektif dan warna memberikan efek intim dan tenang. Warna-warna datar dan garis tegas memperlihatkan obsesi Van Gogh pada ruang pribadi yang stabil, sesuatu yang ia idamkan pada masa tinggalnya di Arles.
+          </p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px"><em>Catatan teknis:</em> Versi pertama disimpan di Van Gogh Museum, Amsterdam.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section style="margin-top:18px;padding:16px;background:rgba(255,255,255,0.01);border-radius:12px;color:var(--muted)">
+      <h2 style="margin-top:0">Panduan penggunaan gambar</h2>
+      <p>Setiap karya memiliki <strong>kode foto (VVG-001 s/d VVG-006)</strong>. Ganti file di folder <code>images/</code> dengan nama file yang sesuai (mis. <code>starry_night.jpg</code>) dan jangan lupa menyertakan lisensi atau kredit bila gambar bukan milik publik domain.</p>
+      <p style="font-size:13px;margin-top:6px">Contoh struktur proyek:
+        <pre style="background:#071726;padding:8px;border-radius:8px;color:#9fb1c8">/project-root
+  /images
+    starry_night.jpg  (VVG-001)
+    sunflowers_14.jpg  (VVG-002)
+    self_portrait.jpg   (VVG-003)
+    potato_eaters.jpg   (VVG-004)
+    wheatfield_with_crows.jpg (VVG-005)
+    bedroom.jpg         (VVG-006)
+  index.html</pre>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>Website sederhana — dibuat otomatis. Foto: ganti dengan file lokal dan sertakan kredit ketika diperlukan.</small>
+    </div>
+  </footer>
+</body>
+</html>
